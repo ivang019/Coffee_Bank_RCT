@@ -1,0 +1,10 @@
+estrato,n,max_abs_smd,variable
+12-23|minimo,3098,0.08484171801906974,limite
+12-23|revolvente,8324,0.0782163958728756,pct_saldo_promociones
+12-23|totalero,26454,0.03257764182506874,region=occidente_bajio
+24+|minimo,13801,0.04310558443046956,escolaridad=ninguno
+24+|revolvente,37211,0.023585481032585686,atraso_tarjeta_desde_jun23
+24+|totalero,117164,0.016193517325032644,condicion_actividad=otra
+6-11|minimo,1943,0.12578911225717318,estado_conyugal=divorciado
+6-11|revolvente,5554,0.06573434001093581,condicion_actividad=estudiante
+6-11|totalero,17210,0.031147819088802084,posicion_ocupacion=sin_pago

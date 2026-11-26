@@ -1,0 +1,201 @@
+{
+  "config": {
+    "semilla": 20261123,
+    "n_tarjetas": 300000,
+    "mezcla_tipo": {
+      "Clasica": 251,
+      "Oro": 2928,
+      "Platino": 255
+    },
+    "limite_medio_tipo": {
+      "Clasica": 62000,
+      "Oro": 64000,
+      "Platino": 199000
+    },
+    "saldo_medio_objetivo": 26952.838427947598,
+    "no_totaleros_tarjetas": 0.314,
+    "no_totaleros_saldo": 0.583,
+    "tasa_efectiva_no_totaleros": 0.373,
+    "minimo_entre_no_totaleros": 0.255,
+    "elasticidad_limite_ingreso": 0.5,
+    "ruido_limite_sd": 0.3,
+    "antiguedad_prob": {
+      "<6": 0.08,
+      "6-11": 0.1,
+      "12-23": 0.15,
+      "24+": 0.67
+    },
+    "aumento_reciente_prob": 0.15,
+    "aumento_pct": 0.25,
+    "aceptacion": {
+      "totalero": 0.4,
+      "revolvente": 0.65,
+      "minimo": 0.75
+    },
+    "respuesta_deuda": {
+      "minimo": {
+        "6-11": 0.69,
+        "12-23": 0.55,
+        "24+": 0.4
+      },
+      "revolvente": {
+        "6-11": 0.35,
+        "12-23": 0.25,
+        "24+": 0.15
+      },
+      "totalero": {
+        "6-11": 0.1,
+        "12-23": 0.06,
+        "24+": 0.03
+      }
+    },
+    "respuesta_sd": 0.5,
+    "incumplimiento_12m_control_elegibles": 0.04,
+    "riesgo": {
+      "uso": 2.0,
+      "carga": 0.5,
+      "minimo": 0.4,
+      "revolvente": 0.4,
+      "ln_ingreso": -0.4,
+      "antiguedad_6_11": 0.4,
+      "u_sd": 1.0,
+      "choque_prob": 0.08,
+      "choque_efecto": 1.2,
+      "atraso_previo": 0.7,
+      "informal": 0.3,
+      "ingreso_variable": 0.2,
+      "nomina_en_banco": -0.3,
+      "consultas_buro": 0.15
+    },
+    "ingreso_minimo_mensual": 7500,
+    "nomina_mismo_banco": 0.5,
+    "tarjetas_otros_media": 0.6,
+    "disposicion_al_incumplir": 0.5,
+    "severidad": 0.8,
+    "costo_fondeo": 0.08,
+    "horizonte_meses": 12
+  },
+  "controles": {
+    "n_tarjetas": 300000,
+    "n_elegibles": 230759,
+    "n_oferta": 115378,
+    "n_control": 115381,
+    "mezcla_tipo": {
+      "Oro": 0.8526,
+      "Platino": 0.0743,
+      "Clasica": 0.0731
+    },
+    "limite_medio_tipo": {
+      "Clasica": 62000.0,
+      "Oro": 64000.0,
+      "Platino": 199000.0
+    },
+    "saldo_medio": 26952.838427966748,
+    "objetivo_saldo_medio": 26952.838427947598,
+    "no_totaleros_tarjetas": 0.3140866666666667,
+    "no_totaleros_saldo": 0.5829999999994145,
+    "minimo_entre_no_totaleros": 0.2548871861269713,
+    "uso_medio_por_tipo_pago": {
+      "minimo": 0.876,
+      "revolvente": 0.695,
+      "totalero": 0.214
+    },
+    "incumplimiento_12m_control_elegibles": 0.04023678383074983,
+    "incumplimiento_12m_oferta_elegibles": 0.040635468172422314,
+    "aceptacion_media": 0.4826637314254265,
+    "respuesta_deuda_media_aceptan": 0.13679178651359974,
+    "valor_neto_control_medio": 1208.9163819781775,
+    "efecto_verdadero_itt_valor": -154.4169597180968,
+    "efecto_estimado_dif_medias": -161.70412575680075,
+    "efecto_por_estrato": [
+      {
+        "estrato": "12-23|minimo",
+        "n": 3098,
+        "efecto_valor": -2134.8632,
+        "inc_control": 0.1795,
+        "inc_oferta": 0.205
+      },
+      {
+        "estrato": "12-23|revolvente",
+        "n": 8324,
+        "efecto_valor": -122.5213,
+        "inc_control": 0.0852,
+        "inc_oferta": 0.0854
+      },
+      {
+        "estrato": "12-23|totalero",
+        "n": 26454,
+        "efecto_valor": -27.2697,
+        "inc_control": 0.0054,
+        "inc_oferta": 0.0053
+      },
+      {
+        "estrato": "24+|minimo",
+        "n": 13801,
+        "efecto_valor": -1257.5542,
+        "inc_control": 0.1848,
+        "inc_oferta": 0.1926
+      },
+      {
+        "estrato": "24+|revolvente",
+        "n": 37211,
+        "efecto_valor": 80.848,
+        "inc_control": 0.0903,
+        "inc_oferta": 0.0853
+      },
+      {
+        "estrato": "24+|totalero",
+        "n": 117164,
+        "efecto_valor": -19.6904,
+        "inc_control": 0.0055,
+        "inc_oferta": 0.0053
+      },
+      {
+        "estrato": "6-11|minimo",
+        "n": 1943,
+        "efecto_valor": -3380.6389,
+        "inc_control": 0.2419,
+        "inc_oferta": 0.282
+      },
+      {
+        "estrato": "6-11|revolvente",
+        "n": 5554,
+        "efecto_valor": -541.3867,
+        "inc_control": 0.128,
+        "inc_oferta": 0.1338
+      },
+      {
+        "estrato": "6-11|totalero",
+        "n": 17210,
+        "efecto_valor": -60.9249,
+        "inc_control": 0.0084,
+        "inc_oferta": 0.0083
+      }
+    ],
+    "parametros_calibrados": {
+      "a_no_totalero": -1.3514623935461714,
+      "a_minimo": -1.8506536525255797,
+      "escala_uso_totalero": 1.070446890294984,
+      "escala_uso_no_totalero": 1.4187426894736972,
+      "intercepto_riesgo": -6.786230202496881
+    },
+    "perfiles_enif": 2196,
+    "perfiles_ingreso_imputado": 0.2222222222222222,
+    "ingreso_mediano_por_tipo": {
+      "Clasica": 6776.0,
+      "Oro": 12354.0,
+      "Platino": 49544.0
+    },
+    "no_totalero_por_formal": {
+      "0": 0.358,
+      "1": 0.275
+    },
+    "incumplimiento_control_por_atraso_previo": {
+      "0": 0.0327,
+      "1": 0.0789
+    }
+  },
+  "entradas_sha256": {
+    "enif_2024_bd_csv.zip": "00e4b0b42775276b2da236a5bba8c64dc5a92c289908a4727dec93dc7684f039"
+  }
+}
